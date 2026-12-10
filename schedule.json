@@ -2,6 +2,12 @@
   "toPG": [
     {
       "type": "Fastcraft",
+      "company": "Galerian Water",
+      "time": "6:30 AM",
+      "note": "Additional trip"
+    },
+    {
+      "type": "Fastcraft",
       "company": "Island Water",
       "time": "7:30 AM"
     },
@@ -13,8 +19,7 @@
     {
       "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "9:45 AM",
-      "note": "Temporarily Unavailable"
+      "time": "9:45 AM"
     },
     {
       "type": "RoRo",
@@ -47,8 +52,7 @@
     {
       "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "6:00 AM",
-      "note": "Temporarily Unavailable"
+      "time": "6:00 AM"
     },
     {
       "type": "Fastcraft",
@@ -73,8 +77,7 @@
     {
       "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "11:45 AM",
-      "note": "Temporarily Unavailable"
+      "time": "11:45 AM"
     },
     {
       "type": "Fastcraft",
@@ -96,12 +99,6 @@
       "type": "RoRo",
       "company": "Montenegro",
       "time": "2:00 PM"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "2:30 PM",
-      "note": "Additional trip"
     },
     {
       "type": "Fastcraft",
