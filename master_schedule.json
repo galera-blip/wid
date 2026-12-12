@@ -7,8 +7,7 @@
     {"type": "Fastcraft", "company": "Montenegro", "time": "10:45 AM"},
     {"type": "Fastcraft", "company": "Galerian Water", "time": "12:45 PM"},
     {"type": "Fastcraft", "company": "Island Water", "time": "1:45 PM"},
-    {"type": "Fastcraft", "company": "Montenegro", "time": "2:00 PM"},
-    {"type": "Fastcraft", "company": "Montenegro", "time": "2:15 PM", "note": "Temporarily Unavailable"}
+    {"type": "Fastcraft", "company": "Montenegro", "time": "2:00 PM"}
   ],
   "toBAT": [
     {"type": "Fastcraft", "company": "Galerian Water", "time": "6:00 AM"},
