@@ -45,7 +45,8 @@
     {
       "type": "Fastcraft",
       "company": "Montenegro",
-      "time": "2:15 PM"
+      "time": "2:15 PM",
+      "note": "Temporarily Unavailable"
     },
     {
       "type": "Fastcraft",
@@ -120,7 +121,8 @@
     {
       "type": "Fastcraft",
       "company": "Montenegro",
-      "time": "3:15 PM"
+      "time": "3:15 PM",
+      "note": "Temporarily Unavailable"
     }
   ]
 }
