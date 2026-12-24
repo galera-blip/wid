@@ -12,8 +12,15 @@
     },
     {
       "type": "Fastcraft",
+      "company": "Island Water",
+      "time": "9:00 AM",
+      "note": "Additional trip"
+    },
+    {
+      "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "9:45 AM"
+      "time": "9:45 AM",
+      "note": "Temporarily Unavailable"
     },
     {
       "type": "RoRo",
@@ -29,7 +36,8 @@
     {
       "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "12:45 PM"
+      "time": "12:45 PM",
+      "note": "Temporarily Unavailable"
     },
     {
       "type": "Fastcraft",
@@ -46,7 +54,8 @@
     {
       "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "6:00 AM"
+      "time": "6:00 AM",
+      "note": "Temporarily Unavailable"
     },
     {
       "type": "Fastcraft",
@@ -62,7 +71,8 @@
     {
       "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "10:00 AM"
+      "time": "10:00 AM",
+      "note": "Temporarily Unavailable"
     },
     {
       "type": "Fastcraft",
@@ -72,7 +82,8 @@
     {
       "type": "Fastcraft",
       "company": "Galerian Water",
-      "time": "11:45 AM"
+      "time": "11:45 AM",
+      "note": "Temporarily Unavailable"
     },
     {
       "type": "Fastcraft",
@@ -90,6 +101,12 @@
       "company": "Montenegro",
       "time": "1:30 PM",
       "note": "Temporarily Unavailable"
+    },
+    {
+      "type": "Fastcraft",
+      "company": "Island Water",
+      "time": "1:45 PM",
+      "note": "Additional trip"
     },
     {
       "type": "RoRo",
