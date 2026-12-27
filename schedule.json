@@ -1,12 +1,6 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "toPG": [
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "6:30 AM",
-      "note": "Additional trip"
-    },
     {
       "type": "Fastcraft",
       "company": "Island Water",
@@ -16,12 +10,6 @@
       "type": "RoRo",
       "company": "Montenegro",
       "time": "8:00 AM"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Island Water",
-      "time": "9:00 AM",
-      "note": "Additional trip"
     },
     {
       "type": "Fastcraft",
@@ -53,18 +41,6 @@
       "type": "Fastcraft",
       "company": "Montenegro",
       "time": "2:00 PM"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "2:30 PM",
-      "note": "Additional trip"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "4:30 PM",
-      "note": "Additional trip"
     }
   ],
   "toBAT": [
@@ -117,21 +93,9 @@
       "note": "Temporarily Unavailable"
     },
     {
-      "type": "Fastcraft",
-      "company": "Island Water",
-      "time": "1:45 PM",
-      "note": "Additional trip"
-    },
-    {
       "type": "RoRo",
       "company": "Montenegro",
       "time": "2:00 PM"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "2:30 PM",
-      "note": "Additional trip"
     },
     {
       "type": "Fastcraft",
@@ -143,12 +107,6 @@
       "company": "Montenegro",
       "time": "3:15 PM",
       "note": "Temporarily Unavailable"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "3:45 PM",
-      "note": "Additional trip"
     }
   ]
 }
