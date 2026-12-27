@@ -341,8 +341,8 @@
   <p class="last-updated" id="lastUpdated" aria-live="polite">Checking update time...</p>
 
   <div class="tabs">
-    <button class="tab active" data-dir="toBAT">Puerto Galera → Batangas</button>
-    <button class="tab" data-dir="toPG">Batangas → Puerto Galera</button>
+    <button class="tab active" data-dir="toPG">Batangas → Puerto Galera</button>
+    <button class="tab" data-dir="toBAT">Puerto Galera → Batangas</button>
   </div>
 
   <!-- NEXT DEPARTURE CARD -->
@@ -413,7 +413,7 @@
   }
 
   let schedule = { toPG: [], toBAT: [] };
-  let currentDir = "toBAT";
+  let currentDir = "toPG";
   let countdownInterval = null;
 
   const cardList = document.getElementById('cardList');
