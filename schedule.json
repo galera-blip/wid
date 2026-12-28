@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "toPG": [
     {
       "type": "Fastcraft",
@@ -16,12 +16,6 @@
       "type": "RoRo",
       "company": "Montenegro",
       "time": "8:00 AM"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "8:00 AM",
-      "note": "Additional trip"
     },
     {
       "type": "Fastcraft",
@@ -71,12 +65,6 @@
       "type": "Fastcraft",
       "company": "Montenegro",
       "time": "7:15 AM"
-    },
-    {
-      "type": "Fastcraft",
-      "company": "Galerian Water",
-      "time": "8:15 AM",
-      "note": "Additional trip"
     },
     {
       "type": "Fastcraft",
